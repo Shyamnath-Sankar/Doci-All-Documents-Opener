@@ -1,0 +1,91 @@
+# ── Misc ──────────────────────────────────────────────────────────────────
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+Thumbs.db
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# ── IDE ───────────────────────────────────────────────────────────────────
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# ── Flutter / Dart / Pub ──────────────────────────────────────────────────
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+.fvm/
+
+# Symbolication / obfuscation
+app.*.symbols
+app.*.map.json
+
+# Android Studio build artifacts
+/android/app/debug
+/android/app/profile
+/android/app/release
+**/android/build/
+**/android/.gradle/
+**/android/app/build/
+
+# Android local
+**/android/**/gradle-wrapper.jar
+**/android/.gradle
+**/android/.kotlin
+**/android/captures/
+**/android/local.properties
+**/android/key.properties
+**/*.keystore
+**/*.jks
+**/android/**/GeneratedPluginRegistrant.java
+**/android/**/.cxx/
+
+# iOS / macOS local
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Runner/GeneratedPluginRegistrant.*
+**/macos/Pods/
+**/macos/Flutter/ephemeral/
+
+# Linux / Windows ephemeral
+**/linux/flutter/ephemeral/
+**/windows/flutter/ephemeral/
+
+# ── Rust (docxide / FRB) ──────────────────────────────────────────────────
+rust/target/
+rust/**/target/
+**/*.rs.bk
+*.pdb
+
+# Flutter Rust Bridge generated artifacts
+# Keep generated Dart bindings in source control so flutter pub get works
+# without running codegen, but ignore intermediate build outputs.
+rust/.frb_codegen/
+.frb_codegen/
+
+# ── Secrets ───────────────────────────────────────────────────────────────
+*.env
+.env.*
+!.env.example
+secrets/
+
+# Claude Code / local agent settings
+.claude/

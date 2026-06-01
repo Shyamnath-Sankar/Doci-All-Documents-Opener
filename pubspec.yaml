@@ -1,0 +1,61 @@
+name: all_doc_viewer
+description: AllDocViewer - Open and view all document types
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # PDF Viewer
+  syncfusion_flutter_pdfviewer: ^33.2.7
+
+  # Native Office viewer — DOCX, PPTX, XLSX rendered fully on-device, no server
+  microsoft_viewer: ^0.0.8
+
+  # File picker
+  file_picker: ^8.0.7
+
+  # Permissions
+  permission_handler: ^11.3.1
+
+  # Receive files from external apps
+  receive_sharing_intent: ^1.8.0
+
+  # Path utilities
+  path: ^1.9.0
+  path_provider: ^2.1.3
+
+  # Share files
+  share_plus: ^10.1.4
+
+  # Recent files storage
+  shared_preferences: ^2.3.2
+
+  # Loading shimmer
+  shimmer: ^3.0.0
+
+  # Markdown rendering
+  flutter_markdown: ^0.7.3
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+  # Intl for date formatting
+  intl: ^0.20.2
+  flutter_document_viewer: ^0.1.0+1
+  flutter_widget_from_html_core: ^0.17.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/onboarding/
